@@ -1,0 +1,6 @@
+{
+  "name": "DeX Video Wallpaper",
+  "description": "Pasang wallpaper video berulang tanpa suara khusus layar eksternal Samsung DeX tanpa root menggunakan Shizuku.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

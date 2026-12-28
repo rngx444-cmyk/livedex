@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">DeX Video Wallpaper</string>
+    <string name="app_subtitle">Wallpaper video khusus layar eksternal · Tanpa root</string>
+    <string name="wallpaper_service_label">DeX Video Wallpaper</string>
+    <string name="wallpaper_description">Memutar video berulang tanpa suara hanya di layar eksternal Samsung DeX (displayId != 0).</string>
+
+    <!-- Status Badges -->
+    <string name="status_ready">Siap</string>
+    <string name="status_waiting">Menunggu</string>
+    <string name="status_error">Gagal</string>
+    <string name="status_connected">Terhubung</string>
+    <string name="status_dex_only">Khusus DeX</string>
+
+    <!-- Section 1: Video -->
+    <string name="section_video">1. Video Wallpaper</string>
+    <string name="video_empty_title">Belum ada video dipilih</string>
+    <string name="video_empty_desc">Pilih file MP4 atau WebM lewat pemilih dokumen sistem. File akan disalin ke penyimpanan internal aplikasi.</string>
+    <string name="action_pick_video">Pilih Video</string>
+    <string name="action_change_video">Ganti Video</string>
+    <string name="action_copying_video">Menyalin video ke internal…</string>
+    <string name="video_preview_cd">Pratinjau video wallpaper</string>
+    <string name="video_empty_art_cd">Ilustrasi layar eksternal Samsung DeX</string>
+    <string name="action_play_preview">Putar pratinjau</string>
+    <string name="action_pause_preview">Jeda pratinjau</string>
+    <string name="video_muted_note">Diputar berulang tanpa suara (mute) • Otomatis dijeda saat tidak terlihat</string>
+    <string name="error_video_copy_failed">Gagal menyalin video ke penyimpanan internal.</string>
+    <string name="error_video_invalid">File video tidak bisa dibaca atau tidak didukung.</string>
+
+    <!-- Section 2: Shizuku -->
+    <string name="section_shizuku">2. Izin &amp; Layanan Shizuku</string>
+    <string name="shizuku_not_installed">Shizuku belum terpasang</string>
+    <string name="shizuku_not_installed_desc">Pasang aplikasi Shizuku dari Play Store atau GitHub, lalu jalankan dengan Wireless Debugging atau ADB.</string>
+    <string name="shizuku_not_running">Shizuku belum berjalan</string>
+    <string name="shizuku_not_running_desc">Buka aplikasi Shizuku dan mulai layanan terlebih dahulu (tanpa root).</string>
+    <string name="shizuku_permission_required">Izin Shizuku diperlukan</string>
+    <string name="shizuku_permission_required_desc">Izinkan aplikasi menjalankan UserService sebagai UID shell (2000) untuk memanggil IWallpaperManager.</string>
+    <string name="shizuku_permission_denied">Izin Shizuku ditolak</string>
+    <string name="shizuku_binding">Menghubungkan UserService (UID shell 2000)…</string>
+    <string name="shizuku_connected">UserService aktif (UID %1$d)</string>
+    <string name="shizuku_connected_desc">Terhubung melalui Shizuku. Siap memanggil setWallpaperComponentChecked dengan callingPackage com.android.shell.</string>
+    <string name="shizuku_ready_to_bind">Izin Shizuku aktif</string>
+    <string name="shizuku_ready_to_bind_desc">Hubungkan UserService untuk mulai mengelola wallpaper DeX.</string>
+    <string name="action_request_shizuku">Minta Izin Shizuku</string>
+    <string name="action_bind_service">Hubungkan UserService</string>
+    <string name="action_refresh_shizuku">Cek Ulang</string>
+
+    <!-- Section 3: Apply & Verify -->
+    <string name="section_apply">3. Terapkan &amp; Verifikasi</string>
+    <string name="apply_safety_note">Hanya menargetkan FLAG_DISPLAY_DEX | FLAG_SYSTEM. Wallpaper layar utama HP tidak diubah.</string>
+    <string name="action_apply_dex">Terapkan ke Samsung DeX</string>
+    <string name="action_applying">Menerapkan &amp; memverifikasi…</string>
+    <string name="action_verify_status">Verifikasi Status</string>
+    <string name="verification_title">Verifikasi (semGetWallpaperComponent)</string>
+    <string name="verification_idle">Belum ada pemeriksaan yang dijalankan.</string>
+    <string name="label_dex_component">Komponen DeX</string>
+    <string name="label_phone_component">Wallpaper HP</string>
+    <string name="label_phone_guard">Keamanan Layar HP</string>
+    <string name="label_signature">Signature API</string>
+    <string name="label_flag">Flag Display</string>
+    <string name="label_calling_pkg">Calling Package</string>
+    <string name="label_diagnostic_log">Log Diagnostik</string>
+    <string name="phone_unchanged_ok">Aman · Tidak berubah</string>
+    <string name="phone_changed_warn">Perhatian · Berubah!</string>
+    <string name="phone_unknown">Belum diketahui</string>
+    <string name="none_value">(kosong / default)</string>
+    <string name="apply_success_msg">Wallpaper video berhasil diterapkan &amp; diverifikasi di Samsung DeX.</string>
+    <string name="apply_mismatch_msg">Perintah terkirim, tetapi hasil semGetWallpaperComponent belum cocok dengan service aplikasi ini.</string>
+    <string name="apply_failed_prefix">Gagal menerapkan ke DeX:</string>
+    <string name="error_no_video_selected">Pilih video terlebih dahulu sebelum menerapkan.</string>
+    <string name="error_service_not_bound">UserService Shizuku belum terhubung.</string>
+
+    <!-- Section 4: About -->
+    <string name="section_about">Tentang</string>
+    <string name="about_developer_row">Developer: @rngx444</string>
+    <string name="about_instagram_cd">Ikon Instagram</string>
+    <string name="about_open_cd">Buka profil Instagram Developer</string>
+    <string name="instagram_url">https://www.instagram.com/rngx444/</string>
+    <string name="toast_no_app_for_link">Tidak ada aplikasi yang dapat membuka tautan tersebut.</string>
+
+    <!-- Display Info -->
+    <string name="display_external_detected">%1$d layar eksternal terdeteksi</string>
+    <string name="display_external_none">Layar eksternal belum terdeteksi</string>
+    <string name="external_display_hint">Wallpaper akan otomatis aktif saat displayId != 0 (Samsung DeX) terhubung.</string>
+</resources>
